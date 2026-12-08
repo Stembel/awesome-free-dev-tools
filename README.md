@@ -156,6 +156,7 @@
 | [ZeroKit Redirect Checker](https://zerokit.dev/tools/redirect-checker.html) | Trace redirect chains | No |
 | [ZeroKit Status Checker](https://zerokit.dev/tools/status-checker.html) | Check if a website is up | No |
 | [ZeroKit Email Validator](https://zerokit.dev/tools/email-validate.html) | Validate email via MX records | No |
+| [FairValid](https://fairvalid.com) | Email verification with 300 shared free credits/month; account required, optional paid top-ups | No |
 | [ZeroKit Tech Detector](https://zerokit.dev/tools/tech-detect.html) | Detect website tech stack | No |
 | [ZeroKit IP Info](https://zerokit.dev/tools/ipinfo.html) | Your public IP, browser, OS info | Yes |
 | [ZeroKit Subnet Calculator](https://zerokit.dev/tools/subnet.html) | Calculate subnet ranges | Yes |
