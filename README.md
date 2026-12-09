@@ -104,6 +104,7 @@
 | Tool | Description | Client-Side |
 |------|-------------|:-----------:|
 | [ZeroKit Word Counter](https://zerokit.dev/tools/wordcount.html) | Count words, characters, reading time | Yes |
+| [Text Tool Shed](https://texttoolshed.com/) | Count words, check readability and compare drafts locally in the browser | Yes |
 | [ZeroKit Text Case](https://zerokit.dev/tools/textcase.html) | Convert between camelCase, snake_case, etc. | Yes |
 | [ZeroKit Text Diff](https://zerokit.dev/tools/diff.html) | Compare two blocks of text | Yes |
 | [ZeroKit Regex Tester](https://zerokit.dev/tools/regex.html) | Test regular expressions with live matching | Yes |
