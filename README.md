@@ -235,6 +235,7 @@
 | [ZeroKit BMI Calculator](https://zerokit.dev/tools/bmi.html) | Body Mass Index with WHO scale | Yes |
 | [ZeroKit Percentage](https://zerokit.dev/tools/percentage.html) | Percentage calculations | Yes |
 | [ZeroKit Tip Calculator](https://zerokit.dev/tools/tip.html) | Tip + bill splitting | Yes |
+| [Seller Tool Shed Profit Margin Calculator](https://sellertoolshed.com/profit-margin-calculator/) | Calculate gross profit, margin and markup from the item cost and selling price. | Yes |
 
 ## Monitoring & DevOps
 
