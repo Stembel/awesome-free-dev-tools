@@ -254,6 +254,7 @@
 | [Can I Use](https://caniuse.com/) | Browser support tables |
 | [Bundlephobia](https://bundlephobia.com/) | npm package size checker |
 | [Carbon](https://carbon.now.sh/) | Beautiful code screenshots |
+| [Device Tool Shed](https://devicetoolshed.com/) | Free browser tests for keyboards, webcams, microphones, monitors and gamepads. | Yes |
 
 ---
 
