@@ -41,6 +41,7 @@
 | [JSONLint](https://jsonlint.com/) | JSON validator and formatter | Yes |
 | [JSON Editor Online](https://jsoneditoronline.org/) | View, edit, format, and validate JSON | Yes |
 | [jq play](https://jqplay.org/) | A playground for jq, the command-line JSON processor | No |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ## Encoders & Decoders
 
